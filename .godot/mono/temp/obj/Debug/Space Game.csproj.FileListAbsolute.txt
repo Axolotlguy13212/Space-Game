@@ -1,0 +1,18 @@
+C:\Users\Owner\Git repos\Space-Game\.godot\mono\temp\bin\Debug\Space Game.deps.json
+C:\Users\Owner\Git repos\Space-Game\.godot\mono\temp\bin\Debug\Space Game.runtimeconfig.json
+C:\Users\Owner\Git repos\Space-Game\.godot\mono\temp\bin\Debug\Space Game.dll
+C:\Users\Owner\Git repos\Space-Game\.godot\mono\temp\bin\Debug\Space Game.pdb
+C:\Users\Owner\Git repos\Space-Game\.godot\mono\temp\bin\Debug\GodotSharp.dll
+C:\Users\Owner\Git repos\Space-Game\.godot\mono\temp\bin\Debug\GodotSharpEditor.dll
+C:\Users\Owner\Git repos\Space-Game\.godot\mono\temp\obj\Debug\Space Game.csproj.AssemblyReference.cache
+C:\Users\Owner\Git repos\Space-Game\.godot\mono\temp\obj\Debug\Space Game.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Owner\Git repos\Space-Game\.godot\mono\temp\obj\Debug\Space Game.AssemblyInfoInputs.cache
+C:\Users\Owner\Git repos\Space-Game\.godot\mono\temp\obj\Debug\Space Game.AssemblyInfo.cs
+C:\Users\Owner\Git repos\Space-Game\.godot\mono\temp\obj\Debug\Space Game.csproj.CoreCompileInputs.cache
+C:\Users\Owner\Git repos\Space-Game\.godot\mono\temp\obj\Debug\Space Game.sourcelink.json
+C:\Users\Owner\Git repos\Space-Game\.godot\mono\temp\obj\Debug\Space Game.csproj.Up2Date
+C:\Users\Owner\Git repos\Space-Game\.godot\mono\temp\obj\Debug\Space Game.dll
+C:\Users\Owner\Git repos\Space-Game\.godot\mono\temp\obj\Debug\refint\Space Game.dll
+C:\Users\Owner\Git repos\Space-Game\.godot\mono\temp\obj\Debug\Space Game.pdb
+C:\Users\Owner\Git repos\Space-Game\.godot\mono\temp\obj\Debug\Space Game.genruntimeconfig.cache
+C:\Users\Owner\Git repos\Space-Game\.godot\mono\temp\obj\Debug\ref\Space Game.dll

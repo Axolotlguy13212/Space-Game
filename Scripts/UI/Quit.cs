@@ -8,6 +8,14 @@ public partial class Quit : Button
         this.Pressed += OnButtonPressed;
     }
 
+    public override void _Process(double delta)
+    {
+        if (Input.IsActionPressed("QuitGame"))
+        {
+            GetTree().Quit();
+        }
+    }
+
     private void OnButtonPressed()
     {
         GetTree().Quit();

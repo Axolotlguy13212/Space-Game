@@ -1,4 +1,4 @@
-[gd_scene load_steps=11 format=3 uid="uid://b0sdrj6kn8blr"]
+[gd_scene load_steps=12 format=3 uid="uid://b0sdrj6kn8blr"]
 
 [ext_resource type="Texture2D" uid="uid://dvioqugcnycyl" path="res://Images/bg.png" id="1_1axuv"]
 [ext_resource type="Script" uid="uid://bvdup0h8qjw8g" path="res://Scripts/Player/Movement.cs" id="1_6g371"]
@@ -9,6 +9,7 @@
 [ext_resource type="Script" uid="uid://iohtqk1d2gai" path="res://Scripts/Aliens/AlienSpawner.cs" id="5_jcxt1"]
 [ext_resource type="FontFile" uid="uid://c5c6nsu8opudu" path="res://Fonts/Silkscreen-Regular.ttf" id="6_dn05j"]
 [ext_resource type="Script" uid="uid://ck4fl4njpucxm" path="res://Scripts/Other/ScoreManager.cs" id="7_dn05j"]
+[ext_resource type="Texture2D" uid="uid://bftlh6qck00gr" path="res://Images/Controller Buttons/PS4 BUTTONS - Premium Assets/Analogue L Inputs/Button - PS Analogue L.png" id="10_3sxgk"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_6g371"]
 size = Vector2(100, 38)
@@ -82,3 +83,18 @@ offset_bottom = 71.0
 theme_override_fonts/normal_font = ExtResource("6_dn05j")
 theme_override_font_sizes/normal_font_size = 0
 text = "High Score"
+
+[node name="MoveControl_Text" type="RichTextLabel" parent="."]
+offset_left = 52.0
+offset_top = 949.0
+offset_right = 285.0
+offset_bottom = 1042.0
+theme_override_colors/default_color = Color(1, 0, 0, 1)
+theme_override_fonts/normal_font = ExtResource("6_dn05j")
+theme_override_font_sizes/normal_font_size = 67
+text = "Move"
+
+[node name="Button-PsAnalogueL" type="Sprite2D" parent="."]
+position = Vector2(348, 995)
+scale = Vector2(0.2875, 0.2875)
+texture = ExtResource("10_3sxgk")

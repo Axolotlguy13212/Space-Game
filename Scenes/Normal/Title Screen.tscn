@@ -1,4 +1,4 @@
-[gd_scene load_steps=7 format=3 uid="uid://bp45n3hfgg3c3"]
+[gd_scene load_steps=9 format=3 uid="uid://bp45n3hfgg3c3"]
 
 [ext_resource type="Texture2D" uid="uid://dvioqugcnycyl" path="res://Images/bg.png" id="1_8f1sv"]
 [ext_resource type="FontFile" uid="uid://c5c6nsu8opudu" path="res://Fonts/Silkscreen-Regular.ttf" id="1_wdsci"]
@@ -6,6 +6,8 @@
 [ext_resource type="Script" uid="uid://bd1uv22i3mx58" path="res://Scripts/UI/Quit.cs" id="3_s0mot"]
 [ext_resource type="Texture2D" uid="uid://boxbcdptsw5gb" path="res://Images/Aliens/Alien_TitleScreen.png" id="4_2paew"]
 [ext_resource type="AudioStream" uid="uid://b3uultfbxv3oq" path="res://Audio/TitleTheme.wav" id="5_jb6po"]
+[ext_resource type="Texture2D" uid="uid://d2unefcnqhlf" path="res://Images/Controller Buttons/PS4 BUTTONS - Premium Assets/Main Buttons/Button - PS Circle 1.svg" id="7_1g1mo"]
+[ext_resource type="Texture2D" uid="uid://v0mhg0w1iodx" path="res://Images/Controller Buttons/PS4 BUTTONS - Premium Assets/Main Buttons/Button - PS Triangle 1.svg" id="8_ij5wg"]
 
 [node name="TitleScreen" type="Control"]
 layout_mode = 3
@@ -71,3 +73,11 @@ theme_override_colors/default_color = Color(0, 1, 1, 1)
 theme_override_fonts/normal_font = ExtResource("1_wdsci")
 theme_override_font_sizes/normal_font_size = 96
 text = "Space Game"
+
+[node name="Button-PsCircle1" type="Sprite2D" parent="."]
+position = Vector2(1085, 873)
+texture = ExtResource("7_1g1mo")
+
+[node name="Button-PsTriangle1" type="Sprite2D" parent="."]
+position = Vector2(1089, 725)
+texture = ExtResource("8_ij5wg")

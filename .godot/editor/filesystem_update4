@@ -1,0 +1,14 @@
+res://Scenes/Normal/Title Screen.tscn
+res://Scripts/Aliens/AlienSpawner.cs
+res://Scripts/Asteroids/AsteroidMovement.cs
+res://Scripts/Asteroids/AsteroidSpawner.cs
+res://Scripts/Asteroids/AsteroidSprite.cs
+res://Scripts/Other/BgMovement.cs
+res://Scripts/Other/Score.cs
+res://Scripts/Other/ScoreManager.cs
+res://Scripts/Player/AlienShip_Map/Movement_AlienShip.cs
+res://Scripts/Player/Death.cs
+res://Scripts/Player/Movement.cs
+res://Scripts/UI/Play.cs
+res://Scripts/UI/Quit.cs
+res://Scenes/Normal/Space.tscn
